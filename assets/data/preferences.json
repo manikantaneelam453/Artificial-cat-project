@@ -1,0 +1,18 @@
+{
+    "system": {
+        "theme": "dark",
+        "language": "en",
+        "volume": 0.7,
+        "notifications": true,
+        "auto_login": false
+    },
+    "cat": {
+        "name": "Whiskers",
+        "breed": "Virtual Tabby",
+        "personality": {
+            "playfulness": 0.7,
+            "curiosity": 0.8,
+            "laziness": 0.3
+        }
+    }
+}

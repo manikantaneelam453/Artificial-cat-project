@@ -1,0 +1,52 @@
+
+sounds/
+├── meow1.wav              # Cat meow sound 1
+├── meow2.wav              # Cat meow sound 2
+├── meow3.wav              # Cat meow sound 3
+├── purr1.wav              # Purring sound 1
+├── purr2.wav              # Purring sound 2
+├── hiss.wav               # Angry hiss
+├── eating.wav             # Eating/crunching sound
+├── drinking.wav           # Drinking/lapping sound
+├── scratching.wav         # Scratching post sound
+├── toy_squeak.wav         # Toy squeak
+├── background_music.mp3   # Ambient background music
+└── 📁 ui_sounds/          # UI feedback sounds
+    ├── button_click.wav
+    ├── notification.wav
+    └── error.wav
+
+
+images/
+├── cat_idle.png          # Cat standing/idle pose
+├── cat_sleep.png         # Cat sleeping
+├── cat_play.png          # Cat playing
+├── cat_eat.png           # Cat eating
+├── cat_angry.png         # Cat angry
+├── 📁 ui_elements/       # Buttons, backgrounds, UI parts
+│   ├── button_normal.png
+│   ├── button_hover.png
+│   ├── button_pressed.png
+│   ├── background.jpg
+│   ├── panel.png
+│   └── slider_handle.png
+├── 📁 icons/             # Small icons
+│   ├── app_icon.png      # 256x256 app icon
+│   ├── app_icon.ico      # Windows icon
+│   ├── app_icon.icns     # macOS icon
+│   └── 📁 emotion_icons/ # Emotion indicators
+│       ├── happy.png
+│       ├── sad.png
+│       ├── angry.png
+│       └── sleepy.png
+└── 📁 environment/       # Background elements
+    ├── bowl.png          # Food bowl
+    ├── bed.png           # Cat bed
+    ├── toy.png           # Toy ball
+    └── scratch_post.png  # Scratch post
+
+
+
+https://assets.mixkit.co/sfx/download/mixkit-cat-meow-109.mp3
+https://assets.mixkit.co/sfx/download/mixkit-cat-purring-119.mp3
+https://assets.mixkit.co/sfx/download/mixkit-angry-cat-hiss-108.mp3

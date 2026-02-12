@@ -1,0 +1,46 @@
+CONNECTIONS:
+
+1. POWER:
+   - Power Bank USB → Raspberry Pi USB-C
+   - Raspberry Pi 5V → PCA9685 VCC
+   - Raspberry Pi GND → Common Ground Bus
+
+2. SENSORS:
+   - HC-SR04 Trig → GPIO 23
+   - HC-SR04 Echo → GPIO 24
+   - HC-SR04 VCC → 5V
+   - HC-SR04 GND → GND
+   
+   - HC-SR501 Out → GPIO 17
+   - HC-SR501 VCC → 5V
+   - HC-SR501 GND → GND
+
+3. BUTTONS (Pull-up):
+   - Button1 → GPIO 27 → GND
+   - Button2 → GPIO 22 → GND
+   - Button3 → GPIO 10 → GND
+
+4. SERVO CONTROLLER (PCA9685):
+   - SDA → GPIO 2 (SDA)
+   - SCL → GPIO 3 (SCL)
+   - VCC → 5V
+   - GND → GND
+   - Servo1 → Channel 0 (Head X)
+   - Servo2 → Channel 1 (Head Y)
+   - Servo3 → Channel 2 (Tail)
+   - Servo4 → Channel 3 (Leg Front)
+   - Servo5 → Channel 4 (Leg Back)
+
+5. DISPLAY (OLED 128x32):
+   - SDA → GPIO 2 (SDA)
+   - SCL → GPIO 3 (SCL)
+   - VCC → 3.3V
+   - GND → GND
+
+6. BUZZER:
+   - Positive → GPIO 18
+   - Negative → GND
+
+7. STATUS LED:
+   - Anode → GPIO 25
+   - Cathode → GND (with 220Ω resistor)

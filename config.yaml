@@ -1,0 +1,85 @@
+# Artificial Cat Configuration
+#cat name 
+cat:
+  name: "Whiskers"          # Change cat's name
+  playfulness: 0.7          # 0.0 to 1.0
+  curiosity: 0.8            # 0.0 to 1.0
+  laziness: 0.3             # 0.0 to 1.0
+
+display:
+  width: 1024               # Window width
+  height: 768               # Window height
+  fullscreen: false         # Fullscreen mode
+
+sensors:
+  camera_index: 0
+  motion_threshold: 1000
+  sound_threshold: 70
+  enable_vision: true
+  enable_audio: true
+
+ai:
+  decision_interval: 0.3
+  learning_enabled: true
+  memory_size: 1000
+  exploration_rate: 0.2
+
+audio:
+  volume: 0.7
+  enabled: true
+
+learning:
+  enabled: true
+  save_interval: 10
+
+hardware:
+  enabled: false
+  controller: "raspberry_pi"
+  port: "/dev/ttyACM0"
+  baud_rate: 9600
+
+logging:
+  level: "INFO"
+  console: true
+  file: true
+  directory: "logs"
+  # Authentication Configuration
+auth:
+  enabled: true
+  require_liveness: true
+  min_confidence: 0.7
+  session_timeout: 3600  # seconds
+  show_overlay: true
+  draw_landmarks: false
+  
+  # PIN configuration
+  pins:
+    admin: "123456"  # Example PIN (in production, use hashed passwords)
+  
+  # Face recognition
+  face_recognition:
+    model: "hog"  # hog or cnn (cnn is more accurate but slower)
+    tolerance: 0.6
+    num_jitters: 1
+  
+  # Liveness detection
+  liveness:
+    required_actions: ["blink", "head_move"]
+    threshold: 0.7
+
+# Security settings
+security:
+  encryption_enabled: true
+  audit_logging: true
+  max_login_attempts: 5
+  lockout_duration: 300  # seconds
+  
+  # Access control
+  default_role: "user"
+  roles:
+    guest:
+      permissions: ["pet_cat", "view_camera"]
+    user:
+      permissions: ["pet_cat", "feed_cat", "play_with_cat", "view_camera", "access_settings"]
+    admin:
+      permissions: ["all"]

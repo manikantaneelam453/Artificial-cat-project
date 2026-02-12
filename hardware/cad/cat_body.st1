@@ -1,0 +1,77 @@
+// Simple Cat Body for 3D Printing
+// Save as cat_body.scad and export to STL
+
+module cat_body() {
+    // Main body
+    translate([0, 0, 20])
+    resize([150, 80, 40])
+    sphere(d=100);
+    
+    // Head
+    translate([60, 0, 35])
+    resize([60, 60, 50])
+    sphere(d=50);
+    
+    // Ears
+    translate([85, 15, 60])
+    rotate([0, 0, 30])
+    cylinder(h=20, r1=8, r2=4);
+    
+    translate([85, -15, 60])
+    rotate([0, 0, -30])
+    cylinder(h=20, r1=8, r2=4);
+    
+    // Legs (simplified)
+    // Front left
+    translate([30, 30, 0])
+    cylinder(h=20, r=10);
+    
+    // Front right
+    translate([30, -30, 0])
+    cylinder(h=20, r=10);
+    
+    // Back left
+    translate([-40, 30, 0])
+    cylinder(h=20, r=12);
+    
+    // Back right
+    translate([-40, -30, 0])
+    cylinder(h=20, r=12);
+    
+    // Tail base
+    translate([-70, 0, 15])
+    rotate([0, 10, 0])
+    cylinder(h=60, r1=12, r2=5);
+}
+
+module servo_mount() {
+    // Servo mounting holes
+    difference() {
+        cube([42, 20, 4], center=true);
+        
+        // Mounting holes
+        translate([15.5, 6, 0])
+        cylinder(h=10, r=2.2, center=true);
+        
+        translate([15.5, -6, 0])
+        cylinder(h=10, r=2.2, center=true);
+        
+        translate([-15.5, 6, 0])
+        cylinder(h=10, r=2.2, center=true);
+        
+        translate([-15.5, -6, 0])
+        cylinder(h=10, r=2.2, center=true);
+        
+        // Servo cutout
+        cube([24, 12, 10], center=true);
+    }
+}
+
+// Render the cat body
+cat_body();
+
+// Uncomment to render servo mounts
+/*
+translate([60, 0, 40]) rotate([0, 90, 0]) servo_mount(); // Head mount
+translate([-80, 0, 20]) rotate([0, -10, 0]) servo_mount(); // Tail mount
+*/

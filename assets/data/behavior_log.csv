@@ -1,0 +1,4 @@
+timestamp,action,user_id,reward,context
+2024-01-15 10:30:00,meow,user001,1.0,hungry
+2024-01-15 10:32:00,sleep,user001,0.5,tired
+2024-01-15 10:35:00,play,user001,0.8,interactive
